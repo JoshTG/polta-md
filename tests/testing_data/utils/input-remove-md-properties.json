@@ -1,0 +1,10 @@
+[
+  {
+    "input": "---\ntest: yes\ndate: 2026-01-01\n---\nREMAINING",
+    "output": ["REMAINING"]
+  },
+  {
+    "input": "REMAINING",
+    "output": ["REMAINING"]
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "input": "|  test |   is here | 1234    |",
+    "output": ["test", "is here", "1234"]
+  }
+]

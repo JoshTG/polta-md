@@ -1,0 +1,11 @@
+# pytest and linter files
+.pytest_cache
+.ruff_cache
+.coverage
+
+# local environment files
+.venv
+.vscode
+
+# python files
+__pycache__
