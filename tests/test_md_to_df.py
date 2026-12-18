@@ -18,8 +18,9 @@ class TestMdToDf(TestCase):
   output_schema: dict[str, DataType]
   df_schema: DataFrame
   df_schemaless: DataFrame
-
-  def __init__(self) -> None:
+  
+  def __init__(self, *args, **kwargs):
+    super().__init__(*args, **kwargs)
     self.output_schema_rows = [
       {'title': 'TEST', 'isbn': 1234, 'purchase_date': date(2025, 1, 1)},
       {'title': 'TEST2', 'isbn': 3456, 'purchase_date': date(2026, 1, 1)}

@@ -19,14 +19,15 @@ class TestUtils(TestCase):
     """Ensure cells can be extracted correctly"""
     fp: str = path.join(self.td_dir, 'input-extract-cells.json')
     assert path.exists(fp)
-    for test_case in load(open(fp, 'r')):
-      assert extract_cells(test_case['input']) \
-        == test_case['output']
+    with open(fp, 'r') as file:
+      for test_case in load(file):
+        assert extract_cells(test_case['input']) \
+          == test_case['output']
 
-    # Ensure malformed inputs are caught
-    self.assertRaises(TypeError, extract_cells, True)
-    self.assertRaises(ValueError, extract_cells, 'TEST')
-    self.assertRaises(ValueError, extract_cells, '| TEST')
+      # Ensure malformed inputs are caught
+      self.assertRaises(TypeError, extract_cells, True)
+      self.assertRaises(ValueError, extract_cells, 'TEST')
+      self.assertRaises(ValueError, extract_cells, '| TEST')
 
   def test_is_table_line_formatting(self) -> None:
     """Ensure markdown table formatting lines are identified properly"""
