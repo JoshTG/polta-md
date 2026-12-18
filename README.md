@@ -77,7 +77,7 @@ Below are the top-level packages with their licenses.
 
 Because this project is open-source, contributions are most welcome by following these steps:
 
-1. Submit the contribution request to the [issues page](https://github.com/JoshTG/polta/issues).
+1. Submit the contribution request to the [issues page](https://github.com/JoshTG/polta-md/issues).
 2. Await signoff/feedback from a repository administrator.
 3. Clone the repository into your local machine.
 4. Create a descriptive feature branch.
