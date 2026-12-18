@@ -1,6 +1,6 @@
 [project]
 name = "polta-md"
-version = "0.1.0"
+version = "0.1.1"
 description = "Markdown table integration with Polta"
 authors = [
   {name = "Joshua Gilliland", email = "jgillilanddata@gmail.com"}

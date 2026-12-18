@@ -42,6 +42,7 @@ def md_to_df(table: str, schema: Schema | None = None,
   # Declare initial fields for DataFrame generation
   rows: list[dict] = []
   headers: list[str] = [] if not schema else list(schema.keys())
+  file_headers_found: bool = False
   lines: list[str] = table.split('\n')
 
   # Remove any markdown proprties from input lines
@@ -57,8 +58,10 @@ def md_to_df(table: str, schema: Schema | None = None,
       continue
 
     # If the line is the header row, extract headers
-    if expect_headers and not headers:
-      headers = extract_cells(line)
+    if expect_headers and not file_headers_found:
+      if not headers:
+        headers = extract_cells(line)
+      file_headers_found = True
       continue
 
     # If the line is a true row, extract cells
