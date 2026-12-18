@@ -112,13 +112,13 @@ def string_to_date(value: str) -> date:
 
   # Iterate int groups and discern date segments
   year, month, day = None, None, None
-  for value in findall(r'[0-9]{1,4}', value):
-    if len(value) == 4:
-      year = value
+  for num in findall(r'[0-9]{1,4}', value):
+    if len(num) == 4:
+      year = num
     elif not month:
-      month = value
+      month = num
     else:
-      day = value
+      day = num
 
   # Ensure every date segment has been found
   if any(x is None for x in [year, month, day]):

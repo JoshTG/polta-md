@@ -5,7 +5,7 @@ from polta_md.utils import (
   extract_cells,
   is_table_line_formatting,
   remove_md_properties,
-  string_to_date
+  string_to_date,
 )
 
 

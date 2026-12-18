@@ -4,7 +4,7 @@ from polars import Config, DataFrame
 @Config(
   tbl_formatting='ASCII_MARKDOWN',
   tbl_hide_column_data_types=True,
-  tbl_hide_dataframe_shape=True  
+  tbl_hide_dataframe_shape=True
 )
 def df_to_md(df: DataFrame) -> str:
   """Converts a DataFrame to a markdown table
